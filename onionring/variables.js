@@ -50,7 +50,8 @@ var sites = [
   "https://reiscyberworld.neocities.org/",
   "https://sidneyscape.space/",
   "https://minxie.likesyou.org/",
-  "https://drparadox.neocities.org/"
+  "https://drparadox.neocities.org/",
+  "https://celcat.neocities.org/"
 ];
 
 //the name of the ring
